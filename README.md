@@ -1,13 +1,12 @@
 # AdvantechManual
 
-此 repository 目前未設定 GitHub description；專案用途請以原始碼與專案檔案為準。
+## 專案用途
 
-## Repository information
+GitHub 未提供正式 description；以下內容依 repository 目前的根目錄檔案整理。
 
-- Owner: `jamesliu69`
-- Visibility: `Public`
-- Default branch: `main`
+## 實際內容
 
-## Notes
+- 主要技術或專案類型：依根目錄檔案整理
 
-This README was added to provide basic repository information. Please refer to the source code, project files, and configuration in this repository for the current implementation details.
+根目錄主要項目：
+- `PCI-1285_1285E_User manual_(CH).pdf`
